@@ -9,7 +9,7 @@ This is a single-user prototype that runs on your machine. Nothing is uploaded u
 Requires Python 3.11+ and Git.
 
 ```sh
-git clone https://github.com/Milo-ve/relay-entry-format.git
+git clone https://github.com/oye-milo/relay-entry-format.git
 cd relay-entry-format
 python3 -m venv .venv
 source .venv/bin/activate        # Windows PowerShell: .venv\Scripts\Activate.ps1

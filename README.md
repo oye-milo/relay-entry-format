@@ -15,7 +15,7 @@ This recovery restores the original knowledge and context purpose while retainin
 Requires Python 3.11+. PyYAML is the only runtime dependency.
 
 ```sh
-git clone https://github.com/Milo-ve/relay-entry-format.git
+git clone https://github.com/oye-milo/relay-entry-format.git
 cd relay-entry-format
 python3 -m venv .venv
 source .venv/bin/activate
